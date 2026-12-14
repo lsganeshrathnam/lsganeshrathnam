@@ -6,12 +6,12 @@ Open to **applied-AI, ML engineering and software engineering** roles in the US.
 
 ## Featured projects
 
-- **[Olist delivery dashboard](https://github.com/lsganeshrathnam/olist-delivery-dashboard)**: Power BI star schema over ~99K orders; on-time delivery was **93.2%** overall but fell to **81%** in March 2018.
-- **[Dental data migration toolkit](https://github.com/lsganeshrathnam/dental-data-migration-toolkit)**: pandas pipeline that normalizes, validates and de-duplicates legacy patient and appointment records, with referential-integrity checks and a pytest suite.
 - **[Student performance prediction](https://github.com/lsganeshrathnam/student-performance-prediction)**: Random Forest reached **86.6%**; dropping prior-period grades cut the best model to **64.7%**, showing most of the signal came from earlier grades. B.Tech team project.
-- **[Bangalore housing price prediction](https://github.com/lsganeshrathnam/bangalore-housing-price-prediction)**: cleaned and feature-engineered 13,320 Bengaluru listings, trained an XGBoost model (**R² 0.836**, MAE 21.5 lakhs on held-out data), and served it through a Flask REST API. Built during my data science internship at Knowledge Solutions India.
 - **Multi-agent contextual reasoning**: prompt engineering and evaluation of a multi-agent LLM system on the TAT-QA benchmark (16,000+ table-text queries); structured Chain-of-Thought prompting improved reasoning accuracy by **15.9%**.
 - **Question paper generation** (B.Tech final-year team project): upload course PDFs and get a 2-, 5- and 10-mark question paper back as a PDF, using Mistral-7B with retrieval over a vector database (LangChain, Sentence Transformers); prompts refined through human-in-the-loop review.
+- **[Bangalore housing price prediction](https://github.com/lsganeshrathnam/bangalore-housing-price-prediction)**: cleaned and feature-engineered 13,320 Bengaluru listings, trained an XGBoost model (**R² 0.836**, MAE 21.5 lakhs on held-out data), and served it through a Flask REST API. Built during my data science internship at Knowledge Solutions India.
+- **[Dental data migration toolkit](https://github.com/lsganeshrathnam/dental-data-migration-toolkit)**: pandas pipeline that normalizes, validates and de-duplicates legacy patient and appointment records, with referential-integrity checks and a pytest suite.
+- **[Olist delivery dashboard](https://github.com/lsganeshrathnam/olist-delivery-dashboard)**: Power BI star schema over ~99K orders; on-time delivery was **93.2%** overall but fell to **81%** in March 2018.
 
 ## Skills
 
