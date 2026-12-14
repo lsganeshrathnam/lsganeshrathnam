@@ -6,7 +6,6 @@ Open to **applied-AI, ML engineering and software engineering** roles in the US.
 
 ## Featured projects
 
-- **[Heart disease prediction](https://github.com/lsganeshrathnam/cse572-heart-disease-prediction)**: seven classifiers on 630K training rows; tuned AdaBoost reached **0.9546 AUC-ROC**, and a cost-sensitive threshold cut missed diagnoses by **67%**. ASU team project.
 - **[Olist delivery dashboard](https://github.com/lsganeshrathnam/olist-delivery-dashboard)**: Power BI star schema over ~99K orders; on-time delivery was **93.2%** overall but fell to **81%** in March 2018.
 - **[Dental data migration toolkit](https://github.com/lsganeshrathnam/dental-data-migration-toolkit)**: pandas pipeline that normalizes, validates and de-duplicates legacy patient and appointment records, with referential-integrity checks and a pytest suite.
 - **[Student performance prediction](https://github.com/lsganeshrathnam/student-performance-prediction)**: Random Forest reached **86.6%**; dropping prior-period grades cut the best model to **64.7%**, showing most of the signal came from earlier grades. B.Tech team project.
