@@ -1,12 +1,11 @@
 # Hi, I'm Ganesh
 
-I build LLM agents and ML systems and care about making them measurable: deterministic replays, test suites, and honest evaluation.
+I build LLM agents and ML systems and care about making them measurable: test suites, clear baselines, and honest evaluation.
 M.S. in Robotics and Autonomous Systems (AI), Arizona State University (May 2026). Previously AI Engineer Intern at Augment AI Labs and AI/ML Engineer at Accenture.
 Open to **applied-AI, ML engineering and software engineering** roles in the US.
 
 ## Featured projects
 
-- **[Computer-use automation](https://github.com/lsganeshrathnam/computer-use-automation-system)**: an LLM drives a live browser once, records the run as a typed, versioned capability, then replays it deterministically with no LLM calls. Python, Playwright, 51 tests.
 - **[Heart disease prediction](https://github.com/lsganeshrathnam/cse572-heart-disease-prediction)**: seven classifiers on 630K training rows; tuned AdaBoost reached **0.9546 AUC-ROC**, and a cost-sensitive threshold cut missed diagnoses by **67%**. ASU team project.
 - **[Olist delivery dashboard](https://github.com/lsganeshrathnam/olist-delivery-dashboard)**: Power BI star schema over ~99K orders; on-time delivery was **93.2%** overall but fell to **81%** in March 2018.
 - **[Dental data migration toolkit](https://github.com/lsganeshrathnam/dental-data-migration-toolkit)**: pandas pipeline that normalizes, validates and de-duplicates legacy patient and appointment records, with referential-integrity checks and a pytest suite.
